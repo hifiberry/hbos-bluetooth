@@ -1,3 +1,11 @@
+hifiberry-bluetooth (1.2.1) stable; urgency=medium
+
+  * The web interface no longer stays down when it starts while the network
+    has an IPv6 address but no IPv4 address yet: nginx could not look up
+    "localhost" then (#9).
+
+ -- HiFiBerry <support@hifiberry.com>  Fri, 01 Jan 2027 11:19:32 +0100
+
 hifiberry-bluetooth (1.2.0) stable; urgency=medium
 
   * A device with more than one Bluetooth adapter, such as the built-in
